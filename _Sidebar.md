@@ -12,6 +12,27 @@
 
 ---
 
+## Render Subsystem
+
+#### [Class Diagram](https://github.com/modelint/tablet-qt/blob/main/documentation/render.pdf)
+
+##### Class descriptions
+
++ [[Display Element]]
++ [[Layer]]
++ [[Linear Display Element]]
++ [[Rectangular Display Element]]
++ [[Render Level]]
++ [[Tablet]]
+
+##### Relationship descriptions
+
++ [[R100]]
++ [[OR101]]
++ [[OR102]]
++ [[R103]]
++ [[R104]]
+
 ## Presentation Subsystem
 
 _mint.tablet.td.1 / Leon Starr / Version 0.4.1_
@@ -71,21 +92,3 @@ Note 24-10-7: There is at least one reversed association on the diagram (R19) an
 + [[R25]]
 + [[R26]]
 
-## Render Subsystem
-
-##### Class descriptions
-
-+ [[Display Element]]
-+ [[Layer]]
-+ [[Linear Display Element]]
-+ [[Rectangular Display Element]]
-+ [[Render Level]]
-+ [[Tablet]]
-
-##### Relationship descriptions
-
-+ [[R100]]
-+ [[OR101]]
-+ [[OR102]]
-+ [[R103]]
-+ [[R104]]
