@@ -19,7 +19,7 @@ Tablet raises the level of abstraction to diagram specific assets. The user can 
 
 Tablet then translates these assets and presentation styles and to graphic library methods and a device specific coordinate system.
 
-A model diagramming client such as the Flatland diagram generator is completely insulated from the
+A model diagramming client such as the [Flatland](https://github.com/modelint/flatland) diagram generator is completely insulated from the
 specifics of any particular graphics library.
 
 Consequently, the Flatland isn't affected by the migration from Cairo to Qt, which was, of course, the whole point of devising the tablet service.
