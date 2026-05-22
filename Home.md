@@ -22,6 +22,8 @@ Tablet then translates these assets and presentation styles and to graphic libra
 A model diagramming client such as the [Flatland](https://github.com/modelint/flatland) diagram generator is completely insulated from the
 specifics of any particular graphics library.
 
-Consequently, the Flatland isn't affected by the migration from Cairo to Qt, which was, of course, the whole point of devising the tablet service.
+Consequently, Flatland isn't affected by the migration from Cairo to Qt to Cairo-SVG, which was, of course, the whole point of devising the tablet service.
 
-In the sidebar you will see references both to the documentation and a class model of the semantics used to design both Tablet and TabletQt.
+In the sidebar you will see references both to the documentation and a class model of the semantics used to design all iterations of Tablet.
+
+_Note: I am in the process of migrating and maintaining the full set of Tablet models here in this wiki. - LS 26-5-22_
