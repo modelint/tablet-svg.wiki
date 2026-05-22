@@ -9,7 +9,9 @@ The [second iteration](https://github.com/modelint/tablet-qt) was intended as a 
 This iteration is a simplified, straight-to-svg implementation.
 
 
-At the level of a graphics library such as Cairo or PyQt we think in terms of drawing graphics and text on a canvas of some sort.
+
+At the level of general purpose graphics represented by SVG, Cairo or PyQt we are drawing elmental graphics and text on a canvas.
+
 Here we specify shapes like rectangle, circle, line, etc with borders and fills. We specify text with fonts, colors, sizes, weights and
 so forth.
 
@@ -17,13 +19,7 @@ Tablet raises the level of abstraction to diagram specific assets. The user can 
 
 Tablet then translates these assets and presentation styles and to graphic library methods and a device specific coordinate system.
 
-The original Tablet was implemented on top of the Cairo graphics library.
-
-TabletQt, as you might guess, uses the Qt library instead with the PyQt bindings.
-
-But both Tablet implementations serve the same purpose with the same functionality.
-
-A model diagramming client such as my Flatland diagram generator is completely insulated from the
+A model diagramming client such as the Flatland diagram generator is completely insulated from the
 specifics of any particular graphics library.
 
 Consequently, the Flatland isn't affected by the migration from Cairo to Qt, which was, of course, the whole point of devising the tablet service.
