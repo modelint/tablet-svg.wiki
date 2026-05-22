@@ -1,4 +1,4 @@
-Tablet is an intermediate graphics rendering layer intended to support the generation of model diagrams such as UML or SysML.
+Tablet is an intermediate graphics rendering layer intended to support the generation of model diagrams such as UML or SysML V2.
 
 This project is the third iteration of the original Tablet project.
 
