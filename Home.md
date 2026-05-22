@@ -1,4 +1,8 @@
-Welcome to the tablet-qt wiki!
+Welcome to the tablet-svg wiki!  This is the third iteration of the original tablet project.
+
+The first iteration of tablet was implemented on top of a set of python cairo bindings.
+The second iteration was intended as a step toward a python gui using PyQT.
+This iteration is a simplified, straight-to-svg implementation.
 
 TabletQt is an intermediate graphics rendering layer intended to support the generation of model diagrams such as UML or SysML.
 
