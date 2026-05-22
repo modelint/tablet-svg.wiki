@@ -28,7 +28,6 @@ Note 24-10-7: There is at least one reversed association on the diagram (R19) an
 + [[Color Usage]]
 + [[Drawing Type]]
 + [[Element]]
-+ [[Layer]]
 + [[Line Pattern]]
 + [[Line Segment]]
 + [[Line Style]]
@@ -42,7 +41,6 @@ Note 24-10-7: There is at least one reversed association on the diagram (R19) an
 + [[Shape Presentation]]
 + [[Sticker]]
 + [[Symbol]]
-+ [[Tablet]]
 + [[Text Element]]
 + [[Text Presentation]]
 + [[Text Style]]
@@ -76,5 +74,14 @@ Note 24-10-7: There is at least one reversed association on the diagram (R19) an
 ## Presentation Subsystem
 
 ##### Class descriptions
+
++ [[Display Element]]
++ [[Layer]]
++ [[Linear Display Element]]
++ [[Rectangular Display Element]]
++ [[Render Level]]
++ [[Tablet]]
+
+
 
 ##### Relationship descriptions
