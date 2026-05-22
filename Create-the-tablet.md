@@ -3,8 +3,8 @@
 Start off by creating a tablet.
 
 ```
-from tabletqt.tablet import Tablet
-from tabletqt.geometry_types import Rect_Size
+from tabletsvg.tablet import Tablet
+from tabletsvt.geometry_types import Rect_Size
 from pathlib import Path
 
 pdf_output_path = Path(__file__).parent / "working" / "tablet.pdf"  # Where the output pdf will be saved
