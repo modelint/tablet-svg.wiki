@@ -20,6 +20,7 @@ _mint.tablet.td.1 / Leon Starr / Version 0.2.0_
 
 ##### Class descriptions
 
++ [[Configuration]]
 + [[Display Element]]
 + [[Layer]]
 + [[Linear Display Element]]
