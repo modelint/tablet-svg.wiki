@@ -1,10 +1,12 @@
-Welcome to the tablet-svg wiki!  This is the third iteration of the original tablet project.
+Tablet is an intermediate graphics rendering layer intended to support the generation of model diagrams such as UML or SysML.
+
+This project is the third iteration of the original Tablet project.
 
 The first iteration of tablet was implemented on top of a set of python cairo bindings.
 The second iteration was intended as a step toward a python gui using PyQT.
+
 This iteration is a simplified, straight-to-svg implementation.
 
-TabletQt is an intermediate graphics rendering layer intended to support the generation of model diagrams such as UML or SysML.
 
 At the level of a graphics library such as Cairo or PyQt we think in terms of drawing graphics and text on a canvas of some sort.
 Here we specify shapes like rectangle, circle, line, etc with borders and fills. We specify text with fonts, colors, sizes, weights and
