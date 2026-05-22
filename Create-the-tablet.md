@@ -1,6 +1,6 @@
 ## Create a Tablet
 
-Start off by creating a tablet.
+Start off by creating a tablet. (You can find examples in the [demo](https://github.com/modelint/tablet-svg/tree/main/src/tabletsvg/demo) directory)
 
 ```
 from tabletsvg.tablet import Tablet
