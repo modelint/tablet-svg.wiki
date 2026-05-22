@@ -82,6 +82,10 @@ Note 24-10-7: There is at least one reversed association on the diagram (R19) an
 + [[Render Level]]
 + [[Tablet]]
 
-
-
 ##### Relationship descriptions
+
++ [[R100]]
++ [[OR101]]
++ [[OR102]]
++ [[R103]]
++ [[R104]]
