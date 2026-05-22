@@ -14,7 +14,7 @@
 
 ## Render Subsystem
 
-#### [Class Diagram](https://github.com/modelint/tablet-qt/blob/main/documentation/render.pdf)
+#### [Class Diagram](https://github.com/modelint/tablet-svg/blob/main/documentation/models/render.pdf)
 
 ##### Class descriptions
 
