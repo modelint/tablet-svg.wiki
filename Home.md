@@ -2,7 +2,7 @@ Tablet is an intermediate graphics rendering layer intended to support the gener
 
 This project is the third iteration of the original Tablet project.
 
-The first iteration of tablet was implemented on top of a set of python cairo bindings.
+The [first iteration](https://github.com/modelint/tablet) of tablet was implemented on top of a set of python cairo bindings.
 
 The [second iteration](https://github.com/modelint/tablet-qt) was intended as a step toward a python gui using PyQT.
 
