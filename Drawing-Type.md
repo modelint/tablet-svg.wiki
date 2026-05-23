@@ -6,7 +6,7 @@ Drawing Types are not limited to model diagrams, however. A frame of headers, fo
 
 A complete diagram (output as a pdf, svg, or some other format) may be a combination of Drawing Types stacked upon one another with one Drawying Type per [[Layer]]. A 'UML State Machine Diagram' drawn on top of a `Title Block Frame' layer with maybe a 'Completion Status' layer at the very top, can all be flattened down in the final output.
 
-You can also select a [[Presentation]] for each Layer to define the styles and colors used on that Layer.
+You can also assign a [[Presentation]] to each Layer to cutomize the styles, colors, and fonts applied to the rendered elements on that Layer.
 
 ### Identifiers
 1. Name
