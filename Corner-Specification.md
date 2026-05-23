@@ -4,7 +4,7 @@ The compartments of a state on a UML state machine diagram provide the motivatin
 
 When a state is drawn with only a title and no other compartments, we round all four corners.
 
-If a state is drawn with both a title and activity compartment, the title compartment would have rounded corners on the top, but sharp corners on the bottom and vice versa for the activity compartement.  This makes it possible to stack the two compartments rectangles vertically with the appearance of a single rectangle with all four corners rounded.
+If a state is drawn with both a title (name SysML2) and activity (body SysML2) compartment, the title compartment would have rounded corners on the top, but sharp corners on the bottom and vice versa for the activity compartement.  This makes it possible to stack the two compartments rectangles vertically with the appearance of a single rectangle with all four corners rounded.
 
 ### Identifiers
 1. ID
