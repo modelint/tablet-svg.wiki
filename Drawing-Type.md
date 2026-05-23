@@ -2,7 +2,7 @@ A mix of graphic and text content commonly used together to fashion a particular
 
 By associating each [[Layer]] with a different Drawing Type, you might define a title block frame on a lower 'frame' Layer and then draw your model diagram on the 'diagram' Layer above it, for example.
 
-You can also select a Presentation for each Layer to define the styles and colors used on that Layer.
+You can also select a [[Presentation]] for each Layer to define the styles and colors used on that Layer.
 
 ### Identifiers
 1. Name
