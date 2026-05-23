@@ -93,3 +93,6 @@ _mint.tablet.td.2 / Leon Starr / Version 0.2.1_
 + [[R25]]
 + [[R26]]
 
+---
+
+## Design Notes
