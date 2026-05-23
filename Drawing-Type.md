@@ -1,6 +1,6 @@
 A mix of graphic and text content commonly used together to fashion a particular type of drawing is regarded as a Drawing Type. An example might be a certain kind of model diagram, say an `Executable UML Class Diagram`. Drawing Types are not limited to model diagrams, however. A frame of headers, footers and a title block for a certain range of sheet sizes is also a Drawing Type. A set of annotations scattered across a sheet with callout lines might also be a Drawing Type.
 
-By associating each Layer with a different Drawing Type, you might define a title block frame on a lower 'frame' Layer and then draw your model diagram on the 'diagram' Layer above it, for example.
+By associating each [[Layer]] with a different Drawing Type, you might define a title block frame on a lower 'frame' Layer and then draw your model diagram on the 'diagram' Layer above it, for example.
 
 You can also select a Presentation for each Layer to define the styles and colors used on that Layer.
 
