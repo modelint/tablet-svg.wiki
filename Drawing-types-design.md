@@ -1,3 +1,3 @@
-Drawing types are defined in the drawing_types.yaml file.
+Presentations for each Drawing Type are specified in the drawing_types.yaml file.
 
-Here we pull together [[Presentation]], [[Shape Presentation]], [[Text Presentation]]
+Here we pull together the [[Presentation]], [[Shape Presentation]] and  [[Text Presentation]] classes in the Presentation Subsystem.
