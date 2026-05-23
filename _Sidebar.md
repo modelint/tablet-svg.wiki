@@ -16,7 +16,7 @@
 
 _mint.tablet.td.1 / Leon Starr / Version 0.2.0_
 
-#### [Class Diagram](https://github.com/modelint/tablet-svg/blob/main/documentation/models/render.pdf)
+#### [Class Diagram](https://github.com/modelint/tablet-svg/blob/main/documentation/models/render/render.pdf)
 
 ##### Class descriptions
 
