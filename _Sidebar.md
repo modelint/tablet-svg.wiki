@@ -40,7 +40,7 @@ _mint.tablet.td.1 / Leon Starr / Version 0.2.0_
 
 _mint.tablet.td.2 / Leon Starr / Version 0.2.1_
 
-#### [Class Diagram](https://github.com/modelint/tablet-svg/blob/main/documentation/models/presentation.pdf)
+#### [Class Diagram](https://github.com/modelint/tablet-svg/blob/main/documentation/models/presentation/presentation.pdf)
 
 ##### Class descriptions
 + [[Asset]]
