@@ -1,0 +1,1 @@
+Drawing types are defined in the drawing_types.yaml file
