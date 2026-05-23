@@ -9,12 +9,18 @@ The two compartments of a state on a UML state machine diagram provides the moti
 
 #### Radius
 
+A value indicating the degree of rounding.  How this is specified varies by drawing platform.
+
 **Type:** Distance
 
 #### Top
 
+The upper corners are rounded if true.
+
 **Type:** Boolean
 
-#### Top
+#### Bottom
+
+The lower corners are rounded if true.
 
 **Type:** Boolean
