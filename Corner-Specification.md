@@ -1,6 +1,8 @@
 A [[Rectangle Presentation]] can appear with four sharp corners, two rounded corners up top, two rounded corners on the bottom, or rounded corners on the top and bottom.
 
-The two compartments of a state on a UML state machine diagram provides the motivating case.
+The compartments of a state on a UML state machine diagram provide the motivating case for this feature.
+
+When a state is drawn with only a title and no other compartments, we round all four corners.  
 
 ### Identifiers
 1. ID
