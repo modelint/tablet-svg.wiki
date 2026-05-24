@@ -4,7 +4,7 @@ A unit of text or graphics drawn on a [[Layer]] is a _display element_. And ever
 ### Identifiers
 1. ID + Layer
 
-Elements are numbered uniquely within a Layer.
+Display Elements are numbered uniquely within a Layer.
 
 ### Attributes
 
@@ -12,4 +12,4 @@ Elements are numbered uniquely within a Layer.
 
 A unique identifier such as E1, E2, ...
 
-**Type:** Element ID, based on Nominal
+**Type:** Display Element ID -> Nominal
