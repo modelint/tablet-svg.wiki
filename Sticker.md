@@ -1,0 +1,3 @@
+Consider the UML class diagram notation where multipicity and conditionality are expressed as fixed text fields: '0..1', '1..*' and so forth.  These are examples of fixed text that are really not so much text as symbols or notation.  In contrast, the name of a state transition on a UML or SysML2 state machine diagram is variable.
+
+For fixed text notation, we abstract the notion of a sticker that is applied in various locations on a drawing, kind of like a bummper sticker or a sticker decorating the back of your laptop. It conveys the idea that a [[Drawing Type]] may define a relevant set of sticke
