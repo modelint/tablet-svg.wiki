@@ -50,7 +50,6 @@ _mint.tablet.td.2 / Leon Starr / Version 0.2.1_
 + [[Color Usage]]
 + [[Corner Specification]]
 + [[Drawing Type]]
-+ [[Element]]
 + [[Line Pattern]]
 + [[Line Segment]]
 + [[Line Style]]
