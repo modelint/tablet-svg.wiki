@@ -11,5 +11,7 @@ In our example, the Drawing Type 'UML class diagram' defines various [[Text Asse
 
 #### Name
 
-**Type:** X, based on String
+The text to be displayed wherever the sticker is affixed.  In our class description example, this would be '0..1', '1..*', etc.
+
+**Type:** Sticker Name -> String
 
