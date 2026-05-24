@@ -60,6 +60,7 @@ _mint.tablet.td.2 / Leon Starr / Version 0.2.1_
 + [[Rectangle]]
 + [[RGB Color]]
 + [[Shape]]
++ [[Shape Fill]]
 + [[Shape Presentation]]
 + [[Sticker]]
 + [[Symbol]] 🖼️ 
