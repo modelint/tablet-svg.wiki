@@ -99,6 +99,7 @@ _mint.tablet.td.2 / Leon Starr / Version 0.2.1_
 + [[R29]]
 + [[R30]]
 + [[R31]]
++ [[R32]]
 
 ---
 
