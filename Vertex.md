@@ -1,4 +1,4 @@
-A point in a Polygon where two line segments meet to form a corner.
+A point in a [[Path]] where two line segments meet to form a corner.
 
 ### Identifiers
 1. Polygon + Layer + Position
