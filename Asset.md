@@ -1,10 +1,13 @@
-Any given [[Drawing Type]] specifies the kinds of text or graphics that might be drawn on it. Each kind of thing that can be drawn is referred to as an _asset_. 
+A [[Drawing Type]] is partially defined by the kinds of text or graphics that can appear on any drawing conforming to that type. When we look at a `SysML2 state machine diagram`, for example, we expect to only see graphical symbols appropriate to that standard.
+
+Each kind of thing that can be drawn on a given Drawing Type is referred to as an _asset_. 
 
 A `class name` might be an Asset defined for the drawing type `Executable UML Class Diagram`, for example.
 
-A `solid dot` might be an Asset defined for an `Executable UML State Machine Diagram`. 
+A `solid dot` might be an Asset defined for an `Executable UML State Machine Diagram`.
 
-The Asset abstraction makes it possible to define the various presentation characteristics such as font size or color fill that can be used to render any associated Elements defined by that Asset. Thus, all `class names` with the same Presentation will be rendered with a common style.
+Remember, though, that a fully rendered [[Tablet]] may consist of multiple [[Layer]]s, and the `SysML2 state machine diagram' could be just one of those Layers. If you define a title block or an annotation Layer for the same Tablet you may see non-standard graphics in the final output, but there will be standards and coherence defined for each individual Layer.
+
 
 ### Identifiers
 
