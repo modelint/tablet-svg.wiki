@@ -1,6 +1,6 @@
-Any given Drawing Type specifies the kinds of text or graphical Elements that might be drawn on it. Each kind of Element is defined as an Asset. 
+Any given [[Drawing Type]] specifies the kinds of text or graphics that might be drawn on it. Each kind of thing that can be drawn is referred to as an _asset_. 
 
-A `class name` might be an Asset defined for the drawing type `Executable UML Class Diagram` for example.
+A `class name` might be an Asset defined for the drawing type `Executable UML Class Diagram`, for example.
 
 A `solid dot` might be an Asset defined for an `Executable UML State Machine Diagram`. 
 
