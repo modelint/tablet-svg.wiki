@@ -2,7 +2,7 @@ A unit of text or graphics drawn on a [[Layer]] is a _display element_. And ever
 
 For example, a block of text, a rectangle, or composite symbol are all examples of Display Elements.
 
-Whereas a Symbol or a Rectangle Presentation specifies a thing that _can_ be drawn, a Display Element is a graphical element that has a distinct placement on a Layer and will actually be drawn.
+Whereas a Symbol or a Rectangle Presentation specifies a thing that _can_ be drawn, a Display Element is a graphical element that has a distinct placement on a Layer and will actually be rendered.
 
 
 ### Identifiers
