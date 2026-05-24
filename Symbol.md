@@ -34,4 +34,4 @@ on associations, generalizations, and any other kind of connector path.
 
 A descriptive name such as 'final state' or 'M arrow' or 'Mc arrows' (for final state transition, many unconditional or many conditional multiplicity).
 
-**Type:** Name, based on String
+**Type:** Name -> String
