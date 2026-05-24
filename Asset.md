@@ -21,7 +21,7 @@ The name `state name only compartment`, for example, could describe a state on a
 
 Or a `transition name` might specify the `p9body: (Palatino, size 9, black ... )` font with a white background.
 
-**Type:** Asset Name, based on Name
+**Type:** Asset Name -> Name -> String
 
 #### Form
 
