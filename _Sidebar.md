@@ -50,6 +50,7 @@ _mint.tablet.td.2 / Leon Starr / Version 0.2.1_
 + [[Color Usage]]
 + [[Corner Specification]]
 + [[Drawing Type]]
++ [[Drawn Asset]]
 + [[Line Pattern]]
 + [[Line Segment]]
 + [[Line Style]]
@@ -64,6 +65,7 @@ _mint.tablet.td.2 / Leon Starr / Version 0.2.1_
 + [[Shape Presentation]]
 + [[Sticker]]
 + [[Symbol]] 🖼️ 
++ [[Text Asset]]
 + [[Text Element]]
 + [[Text Presentation]]
 + [[Text Style]]
