@@ -62,7 +62,7 @@ _mint.tablet.td.2 / Leon Starr / Version 0.2.1_
 + [[Shape Element]]
 + [[Shape Presentation]]
 + [[Sticker]]
-+ [[Symbol]] 👀 
++ [[Symbol]] 🖼️ 
 + [[Text Element]]
 + [[Text Presentation]]
 + [[Text Style]]
