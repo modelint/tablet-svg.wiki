@@ -18,16 +18,14 @@ Assets are named uniquely within a Drawing Type.
 ### Attributes
 
 #### Name
-A name that describes the purpose or usage of a text or graphical Element in the context of some Drawing Type.
+A name that describes the purpose or usage of a text or graphical element in the context of some Drawing Type.
 
-The name `state name only compartment`, for example, could describe a state on an `xUML state machine diagram` Drawing Type corresponding to a rounded rectangle with a white fill and a `normal: (no dash, width 1, black)` line style.
-
-Or a `transition name` might specify the `p9body: (Palatino, size 9, black ... )` font with a white background.
+Example Asset names for our state machine diagram example could be `state title`, `activity`, `transition`, `initial pseudo state`, and so forth.
 
 **Type:** Asset Name -> Name -> String
 
 #### Form
 
-When you create an Asset Presentation for this Asset its either going to be a Shape or Text Presentation. The `state name only compartment` example in the class description above would require one or more Shape Presentations while `transition name` would be styled with one or more Text Presentations.
+The kind of graphic rendered for this Asset.  It establishes what sorts of styles (text, line, fill, etc) that are relevant to that kind of Asset when it comes to defining an [[Asset Presentation]].
 
-**Type:** [ shape | text ]
+**Type:** [ shape | text | symbol ]
